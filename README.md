@@ -9,7 +9,7 @@ CyberGuard AI: Intelligent Cyber Defense for Kenya’s Digital Sovereignty
 **Problem Statement**
 
 
-Kenya’s growing digital economy—driven by mobile banking, e-governance, and fintech innovations—faces an escalating wave of sophisticated cyber threats.
+Kenya’s growing digital economy driven by mobile banking, e-governance, and fintech innovations faces an escalating wave of sophisticated cyber threats.
 From phishing scams targeting M-Pesa users to ransomware attacks on public institutions, the nation’s digital
 infrastructure remains vulnerable. Cyber incidents compromise financial stability, citizen privacy, and national security.
 Traditional cybersecurity systems rely heavily on static rule-based detection, which struggles
@@ -20,10 +20,10 @@ The gap between cybersecurity capability and AI-driven attack sophistication wid
 threatening Kenya’s vision of a secure digital society under the “Digital Superhighway” initiative.
 There’s a national need for an adaptive, intelligent cyber defense ecosystem that learns
 continuously, predicts attacks, and protects critical systems—financial, governmental, and
-infrastructural—before damage occurs.
+infrastructural before damage occurs.
 
 **Proposed Solution**
-CyberGuard AI is an AI-powered cyber intelligence platform designed to predict, detect, and
+CyberGuard AI is an AI powered cyber intelligence platform designed to predict, detect, and
 neutralize cyber threats in real time using multi-layered intelligence.
 
 Core Features:
@@ -33,7 +33,7 @@ networks and autoencoders.
 - Learns attack patterns from global and local datasets, enhancing adaptability to Kenya-specific
 threats.
 2. Cyber Threat Intelligence (CTI) Hub
-- Integrates open-source intelligence (OSINT) and dark web monitoring to detect potential threats
+- Integrates open source intelligence (OSINT) and dark web monitoring to detect potential threats
 targeting Kenyan domains and systems.
 - Uses Natural Language Processing (NLP) to analyze hacker chatter, identify breached data, and
 classify risks.
@@ -62,7 +62,7 @@ Expected Outcomes:
 - 80% faster detection and response to emerging threats
 - Reduction in false positives via adaptive learning
 - Strengthened trust in Kenya’s digital infrastructure
-- A sustainable AI-driven model for national cybersecurity resilience
+- A sustainable AI driven model for national cybersecurity resilience
 - 
 **Technology & Methodology**
   
